@@ -2,6 +2,7 @@
 
 # Overview
   A basic search engine interface built using HTML that redirects queries to Google search.
+  Also contains all my small html activities which I learnt. 
 
 # Features
   - Google Search functionality
