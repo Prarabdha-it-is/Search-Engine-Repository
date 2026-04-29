@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        /*This is an ID selector. It will only apply to the element with the id "foo". ID starts with a hash (#) */
+        #foo {
+            color: red;
+        }
+        /* This is a class selector. It will apply to all elements with the class "pqq". class starts with a period (.) */
+        .pqq {
+            color: green;
+        }
+    </style>
+    <title>Hello World</title>
+<body>
+    <h1 id="foo">Hello World</h1>
+    <h1 class="pqq">My world</h1>
+    <h1 class="pqq">My world is this</h1 >
+</body>
+</html>
+
+<!-- In css specificity order is as follows:
+1. Inline styles (e.g., style="color: red;") - highest specificity
+2. ID selectors (e.g., #foo)
+3. Class selectors (e.g., .pqq)
+4. Element selectors (e.g., h1, p) - lowest specificity */
+
+/* if we had:
+<style>
+    #foo {
+        color: red;
+    }
+    h1 {
+        color: green;
+    }
+</style>
+Then the h1 element with id "foo" would be red because the ID selector has higher */

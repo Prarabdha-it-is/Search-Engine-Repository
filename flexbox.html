@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        /* This is an example of a flex container. The container will arrange its children in a flexible way based on the properties defined below. */
+        #container {
+            display: flex; /* Defines the container as a flex container */
+            flex-wrap: wrap; /* Allows items to wrap onto multiple lines if necessary */
+        }
+        #container > div {
+            background-color: lightblue;
+            padding: 20px;
+            margin: 10px;
+            border: 1px solid blue;
+        }
+    </style>
+    <title>Flexbox</title>
+</head>
+<body>
+    <div id="container">
+        <div>1. This is an example of div elements to explain flexbox</div>
+        <div>2. Flexbox is a layout model that allows you to design flexible and responsive layout structures without using float or positioning.</div>
+        <div>3. The main idea behind the flexbox layout is to give the container the ability to alter its items' width, height, and order to best fill the available space.</div>
+        <div>4. A flex container expands items to fill available free space or shrinks them to prevent overflow.</div>
+        <div>5. To create a flex container, you can set the display property to flex or inline-flex.</div>
+        <div>6. The flex-direction property defines the direction of the main axis (row, row-reverse, column, column-reverse).</div>
+        <div>7. The justify-content property aligns items along the main axis (flex-start, flex-end, center, space-between, space-around).</div>
+        <div>8. The align-items property aligns items along the cross axis (stretch,    flex-start, flex-end, center, baseline).</div>
+        <div>9. The flex-wrap property controls whether the flex container is single-line or multi-line (nowrap, wrap, wrap-reverse).</div>
+        <div>10. The order property allows you to control the order of flex items without changing the HTML structure.</div>
+        <div>11. The flex-grow property defines the ability for a flex item to grow if necessary. It accepts a unitless value that serves as a proportion. It dictates what amount of the available space inside the flex container the item should take up.</div>
+        <div>12. The flex-shrink property defines the ability for a flex item to shrink if necessary. It accepts a unitless value that serves as a proportion. It dictates what amount of the available space inside the flex container the item should take up when the container is too small.</div>
+        <div>13. The flex-basis property defines the default size of an element before the remaining space is distributed. It can be a length (e.g., 20%, 5rem) or auto.</div>      
+    </div>
+</body>
+</html>
